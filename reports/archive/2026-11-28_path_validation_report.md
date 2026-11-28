@@ -69,4 +69,4 @@
 - V1.4 observation backtest after path validation acceptance
 
 ## 生成信息
-- generated_at: 2026-11-28T19:02:21.299466+00:00
+- generated_at: 2026-11-28T20:23:24.817846+00:00
