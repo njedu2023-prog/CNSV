@@ -64,4 +64,4 @@
 - V1.3 20D path distribution after validation acceptance
 
 ## 生成信息
-- generated_at: 2026-12-02T08:06:12.483477+00:00
+- generated_at: 2026-12-02T09:12:35.030922+00:00
