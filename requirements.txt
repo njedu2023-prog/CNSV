@@ -1,7 +1,0 @@
--e .
-pandas>=3.0,<3.1
-pyarrow>=25,<26
-requests>=2.34,<3
-scikit-learn>=1.9,<2
-PyYAML>=6,<7
-pytest>=9,<10
