@@ -1,0 +1,188 @@
+{
+  "start": "20211206",
+  "end": "20261204",
+  "as_of": "20261204",
+  "rows": 49875,
+  "dates": 1212,
+  "early_rows": 11674,
+  "early_days": 262,
+  "early_first": "20211206",
+  "early_last": "20221230",
+  "frozen_rows": 38201,
+  "frozen_days": 950,
+  "frozen_first": "20230103",
+  "frozen_last": "20261204",
+  "original_early_promotion_only": 8214,
+  "original_early_profit_scored": 0,
+  "uncompressed_late_lines_identical": true,
+  "late_bytes_sha256": "2c1cd57c5f162c867ea251d11f3620244a92aaf5bd94d8d79d05a537f249245f",
+  "base_config": {
+    "eval_start": "20211001",
+    "top_k": 10,
+    "min_classifier_dates": 40,
+    "min_classifier_rows": 240,
+    "min_regression_dates": 60,
+    "min_regression_rows": 400,
+    "max_iter": 80,
+    "max_leaf_nodes": 9,
+    "min_samples_leaf": 55,
+    "learning_rate": 0.045,
+    "l2_regularization": 14.0,
+    "random_state": 30,
+    "clip_lo": 0.01,
+    "clip_hi": 0.99
+  },
+  "feature_names": [
+    "d_open_gap",
+    "d_range",
+    "ret_5d_raw",
+    "volatility_20d",
+    "volume_ratio_5d",
+    "d_one_price_up",
+    "d_day_firstboards_log1p",
+    "venue_promotion_20d",
+    "stock_promotion_prior",
+    "stock_promotion_count_log1p",
+    "first_seal_minutes_from_0930",
+    "last_seal_minutes_from_0930",
+    "d_open_times",
+    "turnover_fraction",
+    "seal_amount_log1p_10k_cny",
+    "traded_amount_log1p_10k_cny"
+  ],
+  "prehistory": {
+    "first": "20200701",
+    "last": "20211203",
+    "days": 349,
+    "rows": 11443,
+    "known_net": 10942,
+    "historical_mainboard_only": true,
+    "excluded_previous_SME_before": "20210406",
+    "daily_pool_count_rechecked": true
+  },
+  "sha256_inputs": {
+    "prehistory": "a2d4963421cb253d8d47ed9b60909174896febde61b79145a78edf7b3b732508",
+    "original_input": "f97ecf1f1866f829bd564ca1b306e6b83e5975f8986d6bf83780d52e01e430bc",
+    "original_predictions": "9f1da1bf07618a9fdb79d44593c29881daeabfb5f61411a508c970a4fcab328c",
+    "original_folds": "69f415c148f53143d0704c87cbd3b61dd14e0e31f3525f0729d766566dff3de6"
+  },
+  "sha256_outputs": {
+    "continuous_predictions.jsonl.gz": "93057cd1a0d900aadf3965b44505c119d5e55f622d189bf27cdf10ffcd3e399d",
+    "early_predictions.jsonl.gz": "5e74af85057726d56f720866be3c3375fab8b7f3bb953cd327555417185b0d6a",
+    "folds.json": "2c47f97070569e10c50ee91de99a6558a4e9f6aab45b4d3a353728d4166c1c2c",
+    "main_folds.json": "3041f8cd22d26d7624bedadfa30cb6fd6f04eff47804eb575e91f18c87301390",
+    "predictions.jsonl.gz": "128ad69bc0d82dd4f49db691d667b48591ce5db2a65435739479f7e1f88d5bb8",
+    "session_provenance.json": "5e85442cb0c10dad69ad5bf8c2d552457c54b41c6b9563d7b2e7c03cf8108040"
+  },
+  "continuous_vs_original_950": {
+    "promotion_rank_same": 7113,
+    "profit_rank_same": 4028,
+    "baseline_rank_same": 4543,
+    "top10_both": 7067,
+    "top10_original": 9492
+  },
+  "original_prior_audit": {
+    "checkpoints": {
+      "20211206": {
+        "known_trials": 0,
+        "known_promotions": 0,
+        "last_known_origin": null,
+        "venue_rates": {
+          "SH": 0.5,
+          "SZ": 0.5
+        }
+      },
+      "20221230": {
+        "known_trials": 11612,
+        "known_promotions": 2121,
+        "last_known_origin": "20221229",
+        "venue_rates": {
+          "SH": 0.10468197358934161,
+          "SZ": 0.19583405892255326
+        }
+      },
+      "20230103": {
+        "known_trials": 11646,
+        "known_promotions": 2129,
+        "last_known_origin": "20221230",
+        "venue_rates": {
+          "SH": 0.0969000610195108,
+          "SZ": 0.2017724314545152
+        }
+      },
+      "20261204": {
+        "known_trials": 49746,
+        "known_promotions": 9098,
+        "last_known_origin": "20261203",
+        "venue_rates": {
+          "SH": 0.25979875568749977,
+          "SZ": 0.24722223441907704
+        }
+      }
+    },
+    "changed_by_window": {}
+  },
+  "extension_prior_audit": {
+    "checkpoints": {
+      "20200701": {
+        "known_trials": 0,
+        "known_promotions": 0,
+        "last_known_origin": null,
+        "venue_rates": {
+          "SH": 0.5,
+          "SZ": 0.5
+        }
+      },
+      "20211206": {
+        "known_trials": 11417,
+        "known_promotions": 1793,
+        "last_known_origin": "20211203",
+        "venue_rates": {
+          "SH": 0.12576787694038796,
+          "SZ": 0.14480335256339136
+        }
+      },
+      "20221230": {
+        "known_trials": 23029,
+        "known_promotions": 3914,
+        "last_known_origin": "20221229",
+        "venue_rates": {
+          "SH": 0.1048137912462578,
+          "SZ": 0.19539237390991399
+        }
+      },
+      "20230103": {
+        "known_trials": 23063,
+        "known_promotions": 3922,
+        "last_known_origin": "20221230",
+        "venue_rates": {
+          "SH": 0.09704766587547521,
+          "SZ": 0.20133054544298803
+        }
+      },
+      "20261204": {
+        "known_trials": 61163,
+        "known_promotions": 10891,
+        "last_known_origin": "20261203",
+        "venue_rates": {
+          "SH": 0.25968546718723823,
+          "SZ": 0.24716693024356567
+        }
+      }
+    },
+    "changed_by_window": {
+      "early": {
+        "venue_promotion_20d": 11674,
+        "stock_promotion_prior": 9584,
+        "stock_promotion_count_log1p": 9869
+      },
+      "original_scored_period": {
+        "venue_promotion_20d": 38201,
+        "stock_promotion_prior": 30057,
+        "stock_promotion_count_log1p": 30517
+      }
+    }
+  },
+  "main_record": "First 262 research days reuse the extension; the final 950 keep every byte of the original ranking rows. The two portions start the historical priors and training at different dates.",
+  "continuous_record": "Separate sensitivity fit from the beginning of the extended prehistory; all 1212 target days use one causal initialization. The four fitted heads and eligibility rules are unchanged; only earliest evaluation date and data history differ."
+}

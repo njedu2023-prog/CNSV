@@ -1,0 +1,276 @@
+{
+  "period": [
+    "20211206",
+    "20261204"
+  ],
+  "all_days": 1212,
+  "scored_days": 950,
+  "scored_range": [
+    "20230103",
+    "20261204"
+  ],
+  "unscored_days": 262,
+  "short_pool_days": {
+    "20230314": 9,
+    "20230316": 9,
+    "20230421": 8,
+    "20230905": 9,
+    "20240603": 9,
+    "20240704": 9,
+    "20250407": 9
+  },
+  "all": {
+    "candidates": 9492,
+    "closed": 9220,
+    "wins": 3775,
+    "win_rate": 0.4094360086767896,
+    "average_net_return": -0.004351462407475705,
+    "median_net_return": -0.0111583105525,
+    "worst_net_return": -0.335928571429,
+    "worst_occurrences": [
+      {
+        "signal_date": "20240409",
+        "ts_code": "603963.SH",
+        "name": "大理药业",
+        "exit_date": "20240417"
+      }
+    ],
+    "states": {
+      "closed": 9220,
+      "no_fill": 253,
+      "pending_entry_or_unknown": 10,
+      "pending_exit": 9
+    }
+  },
+  "ranks": {
+    "1": {
+      "candidates": 950,
+      "closed": 932,
+      "wins": 392,
+      "win_rate": 0.4206008583690987,
+      "average_net_return": -0.006590700102996781,
+      "median_net_return": -0.0111106138835,
+      "worst_net_return": -0.335928571429,
+      "worst_occurrences": [
+        {
+          "signal_date": "20240409",
+          "ts_code": "603963.SH",
+          "name": "大理药业",
+          "exit_date": "20240417"
+        }
+      ],
+      "states": {
+        "closed": 932,
+        "no_fill": 16,
+        "pending_entry_or_unknown": 1,
+        "pending_exit": 1
+      }
+    },
+    "2": {
+      "candidates": 950,
+      "closed": 933,
+      "wins": 381,
+      "win_rate": 0.40836012861736337,
+      "average_net_return": -0.0038630774311521976,
+      "median_net_return": -0.011318181818,
+      "worst_net_return": -0.317187312687,
+      "worst_occurrences": [
+        {
+          "signal_date": "20240201",
+          "ts_code": "603221.SH",
+          "name": "爱丽家居",
+          "exit_date": "20240206"
+        }
+      ],
+      "states": {
+        "closed": 933,
+        "no_fill": 15,
+        "pending_entry_or_unknown": 1,
+        "pending_exit": 1
+      }
+    },
+    "3": {
+      "candidates": 950,
+      "closed": 930,
+      "wins": 374,
+      "win_rate": 0.4021505376344086,
+      "average_net_return": -0.007385847516464516,
+      "median_net_return": -0.011930707973,
+      "worst_net_return": -0.317,
+      "worst_occurrences": [
+        {
+          "signal_date": "20260717",
+          "ts_code": "000779.SZ",
+          "name": "甘咨询",
+          "exit_date": "20260723"
+        }
+      ],
+      "states": {
+        "closed": 930,
+        "no_fill": 18,
+        "pending_entry_or_unknown": 1,
+        "pending_exit": 1
+      }
+    },
+    "4": {
+      "candidates": 950,
+      "closed": 921,
+      "wins": 388,
+      "win_rate": 0.4212812160694897,
+      "average_net_return": -0.003226548332591748,
+      "median_net_return": -0.010535665295,
+      "worst_net_return": -0.22226504298,
+      "worst_occurrences": [
+        {
+          "signal_date": "20260515",
+          "ts_code": "002181.SZ",
+          "name": "粤 传 媒",
+          "exit_date": "20260519"
+        }
+      ],
+      "states": {
+        "closed": 921,
+        "no_fill": 27,
+        "pending_entry_or_unknown": 1,
+        "pending_exit": 1
+      }
+    },
+    "5": {
+      "candidates": 950,
+      "closed": 922,
+      "wins": 384,
+      "win_rate": 0.4164859002169197,
+      "average_net_return": -0.0011365927330422995,
+      "median_net_return": -0.008441747573000001,
+      "worst_net_return": -0.242827904452,
+      "worst_occurrences": [
+        {
+          "signal_date": "20251021",
+          "ts_code": "600629.SH",
+          "name": "华建集团",
+          "exit_date": "20251027"
+        }
+      ],
+      "states": {
+        "closed": 922,
+        "no_fill": 26,
+        "pending_entry_or_unknown": 1,
+        "pending_exit": 1
+      }
+    },
+    "6": {
+      "candidates": 950,
+      "closed": 930,
+      "wins": 383,
+      "win_rate": 0.4118279569892473,
+      "average_net_return": -0.003232421213416129,
+      "median_net_return": -0.0106113788325,
+      "worst_net_return": -0.245414096916,
+      "worst_occurrences": [
+        {
+          "signal_date": "20260710",
+          "ts_code": "605598.SH",
+          "name": "上海港湾",
+          "exit_date": "20260715"
+        }
+      ],
+      "states": {
+        "closed": 930,
+        "no_fill": 18,
+        "pending_entry_or_unknown": 1,
+        "pending_exit": 1
+      }
+    },
+    "7": {
+      "candidates": 950,
+      "closed": 920,
+      "wins": 360,
+      "win_rate": 0.391304347826087,
+      "average_net_return": -0.0035277060715217393,
+      "median_net_return": -0.013782896763499999,
+      "worst_net_return": -0.200863636364,
+      "worst_occurrences": [
+        {
+          "signal_date": "20240523",
+          "ts_code": "600225.SH",
+          "name": "卓朗科技",
+          "exit_date": "20240527"
+        }
+      ],
+      "states": {
+        "closed": 920,
+        "no_fill": 29,
+        "pending_entry_or_unknown": 1
+      }
+    },
+    "8": {
+      "candidates": 950,
+      "closed": 920,
+      "wins": 360,
+      "win_rate": 0.391304347826087,
+      "average_net_return": -0.005995142242164131,
+      "median_net_return": -0.012317861465,
+      "worst_net_return": -0.226482758621,
+      "worst_occurrences": [
+        {
+          "signal_date": "20250122",
+          "ts_code": "002917.SZ",
+          "name": "金奥博",
+          "exit_date": "20250124"
+        }
+      ],
+      "states": {
+        "closed": 920,
+        "no_fill": 28,
+        "pending_entry_or_unknown": 1,
+        "pending_exit": 1
+      }
+    },
+    "9": {
+      "candidates": 949,
+      "closed": 920,
+      "wins": 387,
+      "win_rate": 0.4206521739130435,
+      "average_net_return": -0.004245912734639131,
+      "median_net_return": -0.01072737849,
+      "worst_net_return": -0.282519113814,
+      "worst_occurrences": [
+        {
+          "signal_date": "20260710",
+          "ts_code": "002342.SZ",
+          "name": "巨力索具",
+          "exit_date": "20260715"
+        }
+      ],
+      "states": {
+        "closed": 920,
+        "no_fill": 27,
+        "pending_entry_or_unknown": 1,
+        "pending_exit": 1
+      }
+    },
+    "10": {
+      "candidates": 943,
+      "closed": 892,
+      "wins": 366,
+      "win_rate": 0.4103139013452915,
+      "average_net_return": -0.004273385717755605,
+      "median_net_return": -0.0109407757525,
+      "worst_net_return": -0.22924977252,
+      "worst_occurrences": [
+        {
+          "signal_date": "20261112",
+          "ts_code": "002696.SZ",
+          "name": "百洋股份",
+          "exit_date": "20261117"
+        }
+      ],
+      "states": {
+        "closed": 892,
+        "no_fill": 49,
+        "pending_entry_or_unknown": 1,
+        "pending_exit": 1
+      }
+    }
+  }
+}
