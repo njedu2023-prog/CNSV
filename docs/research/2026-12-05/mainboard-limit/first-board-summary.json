@@ -1,0 +1,400 @@
+{
+  "as_of": "2026-12-04",
+  "window_first_market_date": "2021-12-06",
+  "net_cost": 0.0045,
+  "return_unit": "decimal",
+  "firstboard_keys": {
+    "OPEN_NORMAL": 49864,
+    "CLOSED_LIMIT": 16131,
+    "SUSPENDED": 350,
+    "TRADING_NO_LIMIT": 11
+  },
+  "strict": {
+    "n": 49875,
+    "observed": 49746,
+    "unobserved": 129,
+    "counts": {
+      "LIMIT_DOWN": 915,
+      "DOWN": 19996,
+      "LIMIT_UP": 9098,
+      "UP": 19284,
+      "FLAT": 453,
+      "SUSPENDED": 106,
+      "PENDING": 23
+    },
+    "next_up_inclusive_pct": 57.053833,
+    "next_down_inclusive_pct": 42.035541,
+    "next_limit_up_pct": 18.288908,
+    "next_limit_down_pct": 1.839344,
+    "next_flat_pct": 0.910626,
+    "next_open_group": {
+      "OPEN_BELOW_LIMIT": 46348,
+      "ONE_PRICE_UP": 1457,
+      "OPEN_LIMIT_THEN_BELOW": 1941
+    },
+    "next_open_limit_pct": 6.8307,
+    "next_one_price_up_pct": 2.928879,
+    "d_open_group": {
+      "OPEN_BELOW_LIMIT": 47948,
+      "ONE_PRICE_UP": 1205,
+      "OPEN_LIMIT_THEN_BELOW": 722
+    },
+    "d_open_limit_pct": 3.863659,
+    "d_one_price_up_pct": 2.41604,
+    "next_close_above_own_open_count": 21593,
+    "next_close_above_own_open_pct": 43.406505,
+    "mean_next_open_to_close_pct": -0.260578
+  },
+  "next_open_groups": {
+    "NOT_OBSERVED": {
+      "n": 129,
+      "observed": 0,
+      "unobserved": 129,
+      "counts": {
+        "SUSPENDED": 106,
+        "PENDING": 23
+      },
+      "next_up_inclusive_pct": null,
+      "next_down_inclusive_pct": null,
+      "next_limit_up_pct": null,
+      "next_limit_down_pct": null,
+      "next_flat_pct": null,
+      "next_open_group": {},
+      "next_open_limit_pct": null,
+      "next_one_price_up_pct": null,
+      "d_open_group": {
+        "OPEN_BELOW_LIMIT": 123,
+        "OPEN_LIMIT_THEN_BELOW": 5,
+        "ONE_PRICE_UP": 1
+      },
+      "d_open_limit_pct": 4.651163,
+      "d_one_price_up_pct": 0.775194,
+      "next_close_above_own_open_count": 0,
+      "next_close_above_own_open_pct": null,
+      "mean_next_open_to_close_pct": null
+    },
+    "ONE_PRICE_UP": {
+      "n": 1457,
+      "observed": 1457,
+      "unobserved": 0,
+      "counts": {
+        "LIMIT_UP": 1457
+      },
+      "next_up_inclusive_pct": 100.0,
+      "next_down_inclusive_pct": 0.0,
+      "next_limit_up_pct": 100.0,
+      "next_limit_down_pct": 0.0,
+      "next_flat_pct": 0.0,
+      "next_open_group": {
+        "ONE_PRICE_UP": 1457
+      },
+      "next_open_limit_pct": 100.0,
+      "next_one_price_up_pct": 100.0,
+      "d_open_group": {
+        "ONE_PRICE_UP": 273,
+        "OPEN_BELOW_LIMIT": 1157,
+        "OPEN_LIMIT_THEN_BELOW": 27
+      },
+      "d_open_limit_pct": 20.590254,
+      "d_one_price_up_pct": 18.737131,
+      "next_close_above_own_open_count": 0,
+      "next_close_above_own_open_pct": 0.0,
+      "mean_next_open_to_close_pct": 0.0
+    },
+    "OPEN_BELOW_LIMIT": {
+      "n": 46348,
+      "observed": 46348,
+      "unobserved": 0,
+      "counts": {
+        "LIMIT_DOWN": 912,
+        "DOWN": 19797,
+        "LIMIT_UP": 6595,
+        "UP": 18596,
+        "FLAT": 448
+      },
+      "next_up_inclusive_pct": 54.35186,
+      "next_down_inclusive_pct": 44.68154,
+      "next_limit_up_pct": 14.229309,
+      "next_limit_down_pct": 1.967722,
+      "next_flat_pct": 0.966601,
+      "next_open_group": {
+        "OPEN_BELOW_LIMIT": 46348
+      },
+      "next_open_limit_pct": 0.0,
+      "next_one_price_up_pct": 0.0,
+      "d_open_group": {
+        "OPEN_BELOW_LIMIT": 44993,
+        "ONE_PRICE_UP": 707,
+        "OPEN_LIMIT_THEN_BELOW": 648
+      },
+      "d_open_limit_pct": 2.923535,
+      "d_one_price_up_pct": 1.525416,
+      "next_close_above_own_open_count": 21593,
+      "next_close_above_own_open_pct": 46.58885,
+      "mean_next_open_to_close_pct": -0.153469
+    },
+    "OPEN_LIMIT_THEN_BELOW": {
+      "n": 1941,
+      "observed": 1941,
+      "unobserved": 0,
+      "counts": {
+        "LIMIT_UP": 1046,
+        "DOWN": 199,
+        "UP": 688,
+        "FLAT": 5,
+        "LIMIT_DOWN": 3
+      },
+      "next_up_inclusive_pct": 89.335394,
+      "next_down_inclusive_pct": 10.407007,
+      "next_limit_up_pct": 53.889748,
+      "next_limit_down_pct": 0.15456,
+      "next_flat_pct": 0.257599,
+      "next_open_group": {
+        "OPEN_LIMIT_THEN_BELOW": 1941
+      },
+      "next_open_limit_pct": 100.0,
+      "next_one_price_up_pct": 0.0,
+      "d_open_group": {
+        "OPEN_BELOW_LIMIT": 1675,
+        "ONE_PRICE_UP": 224,
+        "OPEN_LIMIT_THEN_BELOW": 42
+      },
+      "d_open_limit_pct": 13.704276,
+      "d_one_price_up_pct": 11.540443,
+      "next_close_above_own_open_count": 0,
+      "next_close_above_own_open_pct": 0.0,
+      "mean_next_open_to_close_pct": -3.013778
+    }
+  },
+  "suspension_sensitivity": {
+    "n": 50225,
+    "observed": 50095,
+    "unobserved": 130,
+    "counts": {
+      "LIMIT_DOWN": 927,
+      "DOWN": 20075,
+      "LIMIT_UP": 9291,
+      "UP": 19348,
+      "FLAT": 454,
+      "SUSPENDED": 107,
+      "PENDING": 23
+    },
+    "next_up_inclusive_pct": 57.169378,
+    "next_down_inclusive_pct": 41.924344,
+    "next_limit_up_pct": 18.546761,
+    "next_limit_down_pct": 1.850484,
+    "next_flat_pct": 0.906278,
+    "next_open_group": {
+      "OPEN_BELOW_LIMIT": 46485,
+      "ONE_PRICE_UP": 1610,
+      "OPEN_LIMIT_THEN_BELOW": 2000
+    },
+    "next_open_limit_pct": 7.206308,
+    "next_one_price_up_pct": 3.213894,
+    "d_open_group": {
+      "OPEN_BELOW_LIMIT": 47999,
+      "ONE_PRICE_UP": 1467,
+      "OPEN_LIMIT_THEN_BELOW": 759
+    },
+    "d_open_limit_pct": 4.432056,
+    "d_one_price_up_pct": 2.920856,
+    "next_close_above_own_open_count": 21635,
+    "next_close_above_own_open_pct": 43.187943,
+    "mean_next_open_to_close_pct": -0.273555
+  },
+  "all_execution": {
+    "opportunities": 49875,
+    "counts": {
+      "CLOSED": 46294,
+      "T_ONE_PRICE_UP": 1457,
+      "T_OPEN_LIMIT_BROKE": 1941,
+      "T_SUSPENDED": 106,
+      "U_PENDING": 54,
+      "T_PENDING": 23
+    },
+    "bought": 46348,
+    "sold": 46294,
+    "gross_mean": -0.003499530258145894,
+    "net_mean": -0.007999530258145893,
+    "net_median": -0.014579082270500001,
+    "net_winning_fraction": 0.39430595757549575,
+    "net_mean_equal_weight_per_signal_day": -0.009688393587081179,
+    "corp_action": 104,
+    "delayed_session": 258,
+    "delayed_minute": 340,
+    "max_delayed_sessions": 21
+  },
+  "per_year": {
+    "2021": {
+      "signals": 991,
+      "observed_T": 990,
+      "T_limit_up": 195,
+      "opportunities": 991,
+      "counts": {
+        "CLOSED": 926,
+        "T_ONE_PRICE_UP": 33,
+        "T_OPEN_LIMIT_BROKE": 31,
+        "T_SUSPENDED": 1
+      },
+      "bought": 926,
+      "sold": 926,
+      "gross_mean": -0.0024437224483974083,
+      "net_mean": -0.006943722448397408,
+      "net_median": -0.0180087571805,
+      "net_winning_fraction": 0.37904967602591794,
+      "net_mean_equal_weight_per_signal_day": -0.005829322775180198,
+      "corp_action": 0,
+      "delayed_session": 3,
+      "delayed_minute": 6,
+      "max_delayed_sessions": 11
+    },
+    "2022": {
+      "signals": 10683,
+      "observed_T": 10656,
+      "T_limit_up": 1934,
+      "opportunities": 10683,
+      "counts": {
+        "CLOSED": 10092,
+        "T_OPEN_LIMIT_BROKE": 306,
+        "T_ONE_PRICE_UP": 258,
+        "T_SUSPENDED": 27
+      },
+      "bought": 10092,
+      "sold": 10092,
+      "gross_mean": -0.004945703445080955,
+      "net_mean": -0.009445703445080954,
+      "net_median": -0.015941654254,
+      "net_winning_fraction": 0.38466111771700356,
+      "net_mean_equal_weight_per_signal_day": -0.010399883842116426,
+      "corp_action": 22,
+      "delayed_session": 46,
+      "delayed_minute": 108,
+      "max_delayed_sessions": 10
+    },
+    "2023": {
+      "signals": 5911,
+      "observed_T": 5899,
+      "T_limit_up": 951,
+      "opportunities": 5911,
+      "counts": {
+        "CLOSED": 5542,
+        "T_ONE_PRICE_UP": 200,
+        "T_OPEN_LIMIT_BROKE": 157,
+        "T_SUSPENDED": 12
+      },
+      "bought": 5542,
+      "sold": 5542,
+      "gross_mean": -0.005071600725484663,
+      "net_mean": -0.009571600725484663,
+      "net_median": -0.016077426717,
+      "net_winning_fraction": 0.36268495128112593,
+      "net_mean_equal_weight_per_signal_day": -0.010931328536171295,
+      "corp_action": 16,
+      "delayed_session": 12,
+      "delayed_minute": 19,
+      "max_delayed_sessions": 10
+    },
+    "2024": {
+      "signals": 10861,
+      "observed_T": 10848,
+      "T_limit_up": 2257,
+      "opportunities": 10861,
+      "counts": {
+        "CLOSED": 9617,
+        "T_ONE_PRICE_UP": 366,
+        "T_OPEN_LIMIT_BROKE": 865,
+        "T_SUSPENDED": 13
+      },
+      "bought": 9617,
+      "sold": 9617,
+      "gross_mean": -0.0024317756307709265,
+      "net_mean": -0.006931775630770926,
+      "net_median": -0.01462145749,
+      "net_winning_fraction": 0.4044920453363835,
+      "net_mean_equal_weight_per_signal_day": -0.010751909924660165,
+      "corp_action": 13,
+      "delayed_session": 71,
+      "delayed_minute": 79,
+      "max_delayed_sessions": 10
+    },
+    "2025": {
+      "signals": 10173,
+      "observed_T": 10145,
+      "T_limit_up": 1889,
+      "opportunities": 10173,
+      "counts": {
+        "CLOSED": 9454,
+        "T_ONE_PRICE_UP": 373,
+        "T_OPEN_LIMIT_BROKE": 318,
+        "T_SUSPENDED": 28
+      },
+      "bought": 9454,
+      "sold": 9454,
+      "gross_mean": -0.0031686549207703618,
+      "net_mean": -0.0076686549207703614,
+      "net_median": -0.015611111111,
+      "net_winning_fraction": 0.3818489528242014,
+      "net_mean_equal_weight_per_signal_day": -0.007804331799300947,
+      "corp_action": 21,
+      "delayed_session": 46,
+      "delayed_minute": 53,
+      "max_delayed_sessions": 20
+    },
+    "2026": {
+      "signals": 11256,
+      "observed_T": 11208,
+      "T_limit_up": 1872,
+      "opportunities": 11256,
+      "counts": {
+        "CLOSED": 10663,
+        "T_ONE_PRICE_UP": 227,
+        "T_OPEN_LIMIT_BROKE": 264,
+        "T_SUSPENDED": 25,
+        "U_PENDING": 54,
+        "T_PENDING": 23
+      },
+      "bought": 10717,
+      "sold": 10663,
+      "gross_mean": -0.0026617899777651695,
+      "net_mean": -0.007161789977765169,
+      "net_median": -0.011035947712,
+      "net_winning_fraction": 0.42305167401294197,
+      "net_mean_equal_weight_per_signal_day": -0.008804531947154318,
+      "corp_action": 32,
+      "delayed_session": 80,
+      "delayed_minute": 75,
+      "max_delayed_sessions": 21
+    }
+  },
+  "posthoc_outcome_groups": {
+    "all_closed": {
+      "n": 46294,
+      "net_mean": -0.007999530258145893,
+      "positive": 18254,
+      "median": -0.014579082270500001
+    },
+    "T_second_board": {
+      "n": 6592,
+      "net_mean": 0.08115275842711803,
+      "positive": 5713,
+      "median": 0.0816184410205
+    },
+    "T_no_second_board": {
+      "n": 39702,
+      "net_mean": -0.022802106627428542,
+      "positive": 12541,
+      "median": -0.0225515289635
+    },
+    "historical_break_even_mix_fraction": 0.21934621929876932,
+    "equal_day_planned_slot_mean": -0.009006450208047667,
+    "complete_signal_days": 1210,
+    "excluded_days": {
+      "days_with_unfinished_outcome": 2
+    }
+  },
+  "local_gzip_sha256": {
+    "模拟交易.jsonl.gz": "0f918b753b77b822b9916af2312851b2e102073f366627a219bc6466f4aa4739",
+    "首板标签.jsonl.gz": "a14cf27df44fc905c45be46c7666919e22be6e6fc63f343a33636744c14fc0c8"
+  },
+  "input_event_sha256": "85afce42ae2746bbcb435dad5ac282190b4ee6794336eaea9bc6544dfedc2c83"
+}
