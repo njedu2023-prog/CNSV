@@ -1,0 +1,20 @@
+{
+  "research_only": true,
+  "as_of": "20261204",
+  "record_built_at_utc": "2026-12-05T16:53:43.440125+00:00",
+  "independent_day_score_matched_all_rows": 23,
+  "standalone_tolerance": 1e-12,
+  "broker_order_submitted": false,
+  "dc20_production_changed": false,
+  "hash_algorithm": "sha256",
+  "archived_locally": {
+    "input.jsonl.gz": "f97ecf1f1866f829bd564ca1b306e6b83e5975f8986d6bf83780d52e01e430bc",
+    "latest_quarter.joblib": "22e336fa538fa84be7d3e2ec691d64e8a30e9fe796b1deb6176b8273f4393d6f",
+    "predictions.jsonl.gz": "9f1da1bf07618a9fdb79d44593c29881daeabfb5f61411a508c970a4fcab328c"
+  },
+  "published": {
+    "ranking-20261204.csv": "76aeca125accec7c1c27bf3fafe5c4d08efc41c6c0540ae8ddeca355438b0830",
+    "evaluation.json": "70ea9d97f3f3907b041b61c1f234b4b0efaf393b089fdd338e26693e456f193c",
+    "training-windows.json": "69f415c148f53143d0704c87cbd3b61dd14e0e31f3525f0729d766566dff3de6"
+  }
+}

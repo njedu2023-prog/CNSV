@@ -1,0 +1,18 @@
+[
+  "d_open_gap",
+  "d_range",
+  "ret_5d_raw",
+  "volatility_20d",
+  "volume_ratio_5d",
+  "d_one_price_up",
+  "d_day_firstboards_log1p",
+  "venue_promotion_20d",
+  "stock_promotion_prior",
+  "stock_promotion_count_log1p",
+  "first_seal_minutes_from_0930",
+  "last_seal_minutes_from_0930",
+  "d_open_times",
+  "turnover_fraction",
+  "seal_amount_log1p_10k_cny",
+  "traded_amount_log1p_10k_cny"
+]
