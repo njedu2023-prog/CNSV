@@ -1,0 +1,62 @@
+{
+  "latest_gzip_sha256": "d34d145faf902b7b225738309fe34c9d5bba10fbcb73db57dbbd05401f99913f",
+  "first": "20200701",
+  "last": "20261204",
+  "signal_days": 1561,
+  "calendar_days": 1561,
+  "no_signal_dates": [],
+  "by_segment": {
+    "warm": 11443,
+    "evaluation": 49875
+  },
+  "missing_by_feature": {
+    "warm": {
+      "ctx_d_one_price_rate": 0,
+      "ctx_d_reopen_rate": 0,
+      "ctx_d_late_seal_rate": 0,
+      "ctx_rel_last_seal_early": 239,
+      "ctx_rel_seal_to_amount": 215,
+      "ctx_5d_promotion_rate": 26,
+      "ctx_5d_closed_net_mean": 63,
+      "ctx_5d_failed_net_mean": 63,
+      "ctx_5d_failed_loss9_rate": 63,
+      "ctx_5d_exit_delay_rate": 63,
+      "ctx_20d_sealbin_failed_net_mean": 403
+    },
+    "evaluation": {
+      "ctx_d_one_price_rate": 0,
+      "ctx_d_reopen_rate": 0,
+      "ctx_d_late_seal_rate": 0,
+      "ctx_rel_last_seal_early": 587,
+      "ctx_rel_seal_to_amount": 584,
+      "ctx_5d_promotion_rate": 0,
+      "ctx_5d_closed_net_mean": 0,
+      "ctx_5d_failed_net_mean": 0,
+      "ctx_5d_failed_loss9_rate": 0,
+      "ctx_5d_exit_delay_rate": 0,
+      "ctx_20d_sealbin_failed_net_mean": 587
+    }
+  },
+  "context_features": [
+    "ctx_d_one_price_rate",
+    "ctx_d_reopen_rate",
+    "ctx_d_late_seal_rate",
+    "ctx_rel_last_seal_early",
+    "ctx_rel_seal_to_amount",
+    "ctx_5d_promotion_rate",
+    "ctx_5d_closed_net_mean",
+    "ctx_5d_failed_net_mean",
+    "ctx_5d_failed_loss9_rate",
+    "ctx_5d_exit_delay_rate",
+    "ctx_20d_sealbin_failed_net_mean"
+  ],
+  "promotion_and_net_window": "label arrival dates including D, signals strictly earlier than D",
+  "latest_rows": 23,
+  "latest_feature_count": 27,
+  "inputs": {
+    "prehistory-input.jsonl.gz:DC30首板盈1至盈10-20261204": "a2d4963421cb253d8d47ed9b60909174896febde61b79145a78edf7b3b732508",
+    "input.jsonl.gz:DC30原生首板-20261204": "f97ecf1f1866f829bd564ca1b306e6b83e5975f8986d6bf83780d52e01e430bc"
+  },
+  "context_sha256": "716600090dad8c6853b341cb5d5daf06bd70205126d0ddb249c6a37e1feddb18",
+  "frozen_sha256": "20410b669b12d2eabee0f58b76bfce5485eabb550fccc63b541d0506a26adc0d"
+}

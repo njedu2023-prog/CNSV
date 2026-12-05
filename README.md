@@ -5,6 +5,7 @@ DC30 在沪深主板非 ST 的常规 10% 首板中，分别计算晋级名次和
 - [系统设计与 DC20 对照](docs/design/dc30-first-board.md)
 - [首板专训回放与 2026-12-04 最终盈利名单](reports/20261204/README.md)
 - [研究原型运行说明](research/runbook.md)
+- [条件盈利模型 v2 与五年对照](reports/20261204/conditional-v2/README.md)保留了可复算的影子研究版本。当前默认模型不变。
 
 ## 开发参考
 

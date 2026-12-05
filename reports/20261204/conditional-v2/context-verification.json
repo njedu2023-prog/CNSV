@@ -1,0 +1,8 @@
+{
+  "old_continuous_priors_compared": 183954,
+  "maximum_difference": 0.0,
+  "frozen_pool": 23,
+  "frozen_features_compared": 621,
+  "sample_days_for_direct_history_filter": 42,
+  "sample_feedback_fields_compared": 10440
+}
